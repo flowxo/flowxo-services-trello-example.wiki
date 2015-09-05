@@ -1,5 +1,3 @@
-The Grunt Runner is a really simple way of running your methods.
-
 The [gruntfile.js](https://github.com/flowxo/flowxo-services-trello-example/blob/2c43b37b9d56d03f7226db47103a0db7ad5c55b7/Gruntfile.js) has a number of useful tasks that you can run from your command line.
 
 Any grunt task can be run from the command line (in the root of the service's directory) by typing ```grunt [taskname]```.  Here are the tasks that you can use:
